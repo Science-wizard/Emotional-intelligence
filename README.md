@@ -2,6 +2,12 @@
 
 🧠 EQ — The Emotional Intelligence Lab
 
+<p align="center">
+  <a href="https://science-wizard.github.io/Emotional-intelligence/"><img alt="Visit the live EQ site" src="https://img.shields.io/badge/%E2%9C%A8_Visit_the_Live_Site-EQ_Emotional_Intelligence_Lab-C4604A?style=for-the-badge"></a>
+  <br/>
+  <a href="https://science-wizard.github.io/Emotional-intelligence/"><strong>🌐 science-wizard.github.io/Emotional-intelligence</strong></a>
+</p>
+
 Understand your emotions. Master your responses. Connect deeply with others.
 
 <p align="center">
