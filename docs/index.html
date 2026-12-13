@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQ — The Emotional Intelligence Lab</title>
+<meta name="description" content="Understand your emotions. Master your responses. Connect deeply with others. An interactive emotional intelligence learning platform: five pillars, real-life simulations, a private emotion journal, and a reflective assessment.">
+<meta name="theme-color" content="#221419">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" type="application/rss+xml" title="EQ" href="favicon.svg">
+</head>
+<body>
+
+<!-- ══════════ NAVIGATION ══════════ -->
+<header class="nav" id="topnav">
+  <a class="brand" href="#home" data-nav="home" aria-label="EQ home">
+    <span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.3 5c3.4 0 5.3 3.6 3.7 6.7C19.5 16.1 12 21 12 21z" transform="scale(0.92) translate(1,0.5)"/></svg></span>
+    <span class="brand-word">EQ<em>· Emotional Intelligence Lab</em></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#home" data-nav="home" class="active">Home</a>
+    <a href="#academy" data-nav="academy">Academy</a>
+    <a href="#simulator" data-nav="simulator">Simulator</a>
+    <a href="#journal" data-nav="journal">Journal</a>
+    <a href="#assessment" data-nav="assessment">Assessment</a>
+    <a href="#progress" data-nav="progress">Progress</a>
+  </nav>
+  <a class="btn btn-rose btn-sm nav-cta" href="#academy" data-nav="academy">Start your journey</a>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+<!-- ═══════════════════════ HOME ═══════════════════════ -->
+<section class="view active" id="view-home">
+
+  <div class="hero" id="hero">
+    <canvas id="heartCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow glow-a" aria-hidden="true"></div>
+    <div class="hero-glow glow-b" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">❤️ &nbsp;EQ — The Emotional Intelligence Lab</p>
+        <h1 class="reveal">The greatest relationship you’ll ever build is the one <em>with yourself.</em></h1>
+        <p class="hero-sub reveal">Understand your emotions, develop empathy, and learn to navigate the complexities of being human — through structured lessons, real-life simulations, and gentle daily practice.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-rose btn-lg" href="#academy" data-nav="academy">Start your journey
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost-light btn-lg" href="#simulator" data-nav="simulator">Try the Simulator</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div><strong>5</strong><span>Pillars of EQ</span></div>
+          <div><strong>4</strong><span>Life simulations</span></div>
+          <div><strong>15</strong><span>Reflection questions</span></div>
+          <div><strong>Private</strong><span>Journal, on your device</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="breath-wrap">
+          <div class="breath-ring ring-2"></div>
+          <div class="breath-ring ring-1"></div>
+          <div class="breath-heart">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </div>
+          <span class="breath-label">breathe in… breathe out</span>
+        </div>
+        <span class="chip chip-1">😌 Calm</span>
+        <span class="chip chip-2">🥹 Grateful</span>
+        <span class="chip chip-3">💗 Loved</span>
+        <span class="chip chip-4">🌱 Growing</span>
+        <span class="chip chip-5">😰 Anxious</span>
+        <span class="chip chip-6">☀️ Hopeful</span>
+      </div>
+    </div>
+    <p class="hero-scroll" aria-hidden="true">scroll gently ↓</p>
+  </div>
+
+  <div class="wrap">
+    <blockquote class="philosophy reveal">
+      <p>“You cannot always control what you feel. But you can learn to understand what you feel, why you feel it — <em>and how you choose to respond.</em>”</p>
+      <cite>— The philosophy behind EQ</cite>
+    </blockquote>
+
+    <section class="section reveal" aria-labelledby="what-title">
+      <p class="eyebrow ey-dark">What is emotional intelligence?</p>
+      <h2 id="what-title">Not another motivational website.<br>A structured way to <em>know yourself.</em></h2>
+      <p class="lede">Most of us spend years learning mathematics, science, and professional skills — and almost no time learning to understand our own emotions, regulate our reactions, or recognise what others might be experiencing. EQ turns emotional intelligence from an abstract idea into a practical, learnable skill.</p>
+      <div class="trio">
+        <article class="trio-card">
+          <span class="trio-ico ico-lav">🪞</span>
+          <h3>Understand</h3>
+          <p>Notice what you’re feeling, name it precisely, and trace it to its trigger. Awareness is where every other skill begins.</p>
+        </article>
+        <article class="trio-card">
+          <span class="trio-ico ico-rose">🌊</span>
+          <h3>Regulate</h3>
+          <p>Feel everything — without being governed by the first impulse. Respond from values, not from reflex.</p>
+        </article>
+        <article class="trio-card">
+          <span class="trio-ico ico-sage">💗</span>
+          <h3>Connect</h3>
+          <p>Step into another person’s perspective, listen deeply, and build relationships that can hold honesty and warmth together.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="pillars-title">
+      <p class="eyebrow ey-dark">The five pillars · Daniel Goleman's framework</p>
+      <h2 id="pillars-title">Five dimensions of <em>being human, well.</em></h2>
+      <p class="lede">Choose a pillar to open its lesson — the psychology behind it, a real moment that shows it, a practice you can do today, and a short knowledge check.</p>
+      <div class="pillar-grid" id="pillarGrid"></div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="sim-title">
+      <div class="sim-banner">
+        <div class="sim-banner-copy">
+          <p class="eyebrow ey-light">🎭 The signature experience</p>
+          <h2 id="sim-title">Don’t just read about empathy.<br><em>Practise it.</em></h2>
+          <p>Step into real-life moments — being misunderstood, criticised in public, investing in a one-sided friendship, watching a friend live your dream — and choose your way through them. Every choice returns honest feedback across five dimensions. There is rarely one “right” answer; there is always a more aware one.</p>
+          <a class="btn btn-cream btn-lg" href="#simulator" data-nav="simulator">Enter the Simulator</a>
+        </div>
+        <div class="sim-banner-visual" aria-hidden="true">
+          <div class="mini-dialogue">
+            <p class="bubble them">“I heard you told the team my section was the reason we’re behind.”</p>
+            <p class="bubble you">“I can hear this landed badly. Can we sit down and untangle it?”</p>
+            <div class="mini-scores">
+              <span>Empathy <strong>▲</strong></span><span>Regulation <strong>▲</strong></span><span>Communication <strong>▲</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="how-title">
+      <p class="eyebrow ey-dark">How EQ works</p>
+      <h2 id="how-title">Learn. Reflect. <em>Practise in the real world.</em></h2>
+      <div class="steps">
+        <article><span class="step-num">1</span><h3>Learn the science</h3><p>Five pillar lessons grounded in Goleman, Gross, Deci &amp; Ryan, and Nonviolent Communication — what happens, why, and how to practise it.</p></article>
+        <article><span class="step-num">2</span><h3>Reflect privately</h3><p>Journal today's emotion, its trigger, and the response you chose. Your words never leave this device.</p></article>
+        <article><span class="step-num">3</span><h3>Practise courageously</h3><p>Simulations, daily challenges, and a five-dimension assessment turn insight into muscle memory.</p></article>
+      </div>
+
+      <div class="roadmap" aria-label="Learning roadmap">
+        <h3>The learning roadmap</h3>
+        <div class="road-line">
+          <div><span class="road-dot"></span><strong>Beginner</strong><p>Self-Awareness<br>Self-Regulation</p></div>
+          <div><span class="road-dot"></span><strong>Intermediate</strong><p>Internal Motivation<br>Empathy</p></div>
+          <div><span class="road-dot"></span><strong>Advanced</strong><p>Relationship<br>Management</p></div>
+          <div><span class="road-dot heart"></span><strong>Lifelong</strong><p>Awareness, practice,<br>&amp; reflection</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="today-title">
+      <div class="today-grid">
+        <div>
+          <p class="eyebrow ey-dark">Today's gentle challenge</p>
+          <h2 id="today-title">Small practice,<br><em>real change.</em></h2>
+          <p class="lede">One tiny exercise a day is how emotional intelligence actually grows — not in bursts of insight, but in repetitions of attention.</p>
+          <a class="btn btn-ink" href="#progress" data-nav="progress">See your progress</a>
+        </div>
+        <div class="today-card" id="todayCard">
+          <p class="today-date" id="todayDate"></p>
+          <p class="today-text" id="todayText"></p>
+          <button class="btn btn-rose" id="todayDone">Mark as done ♥</button>
+          <p class="today-note" id="todayNote">Consistency over intensity. Always.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta reveal">
+      <svg class="cta-heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <h2>Understanding yourself is the beginning<br>of <em>understanding humanity.</em></h2>
+      <p>Begin with one honest minute today.</p>
+      <a class="btn btn-rose btn-lg" href="#journal" data-nav="journal">Open your journal</a>
+    </section>
+  </div>
+</section>
+
+<!-- ═══════════════════════ ACADEMY ═══════════════════════ -->
+<section class="view" id="view-academy">
+  <div class="wrap page-head">
+    <p class="eyebrow ey-dark">Learning Academy</p>
+    <h2>Learn emotional intelligence,<br><em>properly.</em></h2>
+    <p class="lede">Five lessons grounded in real psychology — each with the science, a real-life moment, a practise-you-can-do-today, a reflection, and a knowledge check. Completed lessons are remembered on this device.</p>
+    <div class="academy-summary">
+      <div class="ring-wrap">
+        <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="ring-bg" cx="60" cy="60" r="52"/>
+          <circle class="ring-fg" id="lessonRing" cx="60" cy="60" r="52"/>
+        </svg>
+        <div class="ring-centre"><strong id="lessonCount">0/5</strong><span>lessons</span></div>
+      </div>
+      <div>
+        <h3 id="academyMsg">Your journey begins with a single pillar.</h3>
+        <p>Progress is about consistency and reflection — never competition, never judgement.</p>
+      </div>
+    </div>
+    <div class="academy-layout">
+      <div class="lesson-list" id="lessonList" role="tablist" aria-label="Lessons"></div>
+      <article class="lesson-detail" id="lessonDetail" aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ SIMULATOR ═══════════════════════ -->
+<section class="view" id="view-simulator">
+  <div class="wrap page-head">
+    <p class="eyebrow ey-dark">🎭 Scenario Simulator</p>
+    <h2>Real moments.<br><em>Your choices.</em></h2>
+    <p class="lede">Choose a situation, then respond step by step. After every choice you'll see feedback — and watch five dimensions of your response grow. Human moments rarely have one correct answer; they have more or less aware ones.</p>
+    <div class="sim-picker" id="simPicker"></div>
+    <div id="simStage"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ JOURNAL ═══════════════════════ -->
+<section class="view" id="view-journal">
+  <div class="wrap page-head">
+    <p class="eyebrow ey-dark">❤️ Emotion Journal</p>
+    <h2>A private room<br>for <em>honesty.</em></h2>
+    <p class="lede">Record what you feel, what triggered it, what you thought, how you responded — and what you might choose next time. Entries live only in this browser, on this device. There is no account, no cloud, no audience.</p>
+
+    <div class="journal-layout">
+      <form class="journal-form" id="journalForm" novalidate>
+        <h3>How does today feel?</h3>
+        <div class="emotion-grid" id="emotionGrid" role="radiogroup" aria-label="Choose an emotion"></div>
+        <p class="emotion-note" id="emotionNote">Select an emotion above to begin.</p>
+
+        <label>Intensity <output id="intensityOut">5</output>
+          <input type="range" id="jIntensity" min="1" max="10" value="5" aria-label="Emotion intensity from 1 to 10">
+        </label>
+        <label>What happened?<input type="text" id="jSituation" placeholder="The situation, briefly…" maxlength="180"></label>
+        <label>Possible triggers <span class="hint">(comma-separated — patterns love specifics)</span>
+          <input type="text" id="jTrigger" placeholder="e.g. tired, criticism, comparison, hunger" maxlength="140"></label>
+        <label>What did you think?<textarea id="jThought" rows="2" placeholder="The story your mind told…" maxlength="400"></textarea></label>
+        <label>How did you respond?<textarea id="jResponse" rows="2" placeholder="What you actually did or said…" maxlength="400"></textarea></label>
+        <label>An alternative response?<textarea id="jAlternative" rows="2" placeholder="If you could replay it, what might you choose?" maxlength="400"></textarea></label>
+        <p class="form-error" id="journalError" role="alert" hidden>Please choose an emotion — even 'confused' counts.</p>
+        <button type="submit" class="btn btn-rose btn-lg btn-block">Save this entry ♥</button>
+      </form>
+
+      <div class="journal-side">
+        <div class="panel" id="patternPanel">
+          <h3>Your emotional patterns</h3>
+          <div id="patternBody"><p class="empty">Save your first entry and patterns will appear here — most-felt emotions, common triggers, and your rhythm over time.</p></div>
+        </div>
+        <div class="panel">
+          <h3>Recent entries</h3>
+          <div id="entriesList"><p class="empty">Nothing here yet. Your future self will thank you for starting.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ ASSESSMENT ═══════════════════════ -->
+<section class="view" id="view-assessment">
+  <div class="wrap page-head narrow">
+    <p class="eyebrow ey-dark">EQ Assessment</p>
+    <h2>Fifteen honest questions<br>about <em>you, right now.</em></h2>
+    <p class="lede">Rate how true each statement is for you today. You'll receive five reflective dimension scores, your strongest pillar, a gentle growth edge, and a suggested learning path.</p>
+    <p class="disclaimer">⚠️ These results are reflective indicators for learning — not a scientifically validated diagnosis or a definitive measurement of your emotional intelligence. Emotions aren't grades; they're information.</p>
+    <form id="assessmentForm" novalidate>
+      <div id="assessmentQuestions"></div>
+      <p class="form-error" id="assessmentError" role="alert" hidden>Please answer every question — your first honest instinct is usually right.</p>
+      <button type="submit" class="btn btn-rose btn-lg btn-block">Reveal my profile ♥</button>
+    </form>
+    <div id="assessmentResults" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ PROGRESS ═══════════════════════ -->
+<section class="view" id="view-progress">
+  <div class="wrap page-head">
+    <p class="eyebrow ey-dark">Progress &amp; Personal Growth</p>
+    <h2>Everything you've practised,<br><em>in one calm place.</em></h2>
+    <p class="lede">Lessons, simulations, journaling, challenges — this dashboard simply gathers them. Growth here is measured in attention, not points races.</p>
+    <div id="dashboard"></div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">EQ <span>· The Emotional Intelligence Lab</span></p>
+      <p>Understand your mind. Respect your emotions. Understand others. Build meaningful connections.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#academy" data-nav="academy">Academy</a>
+      <a href="#simulator" data-nav="simulator">Simulator</a>
+      <a href="#journal" data-nav="journal">Journal</a>
+      <a href="#assessment" data-nav="assessment">Assessment</a>
+      <a href="https://github.com/Science-wizard/Emotional-intelligence" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+  <p class="footer-fine">EQ is an educational tool — not a replacement for psychotherapy or professional mental-health care. If you're struggling, please reach out to a professional or a trusted person. Made with ❤️ for humanity.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

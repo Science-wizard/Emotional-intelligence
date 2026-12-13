@@ -10,6 +10,32 @@ Understand your emotions. Master your responses. Connect deeply with others.
   <i>Because understanding yourself is one of the greatest skills you can develop.</i>
 </p>
 
+## 🌐 Live Site
+
+**👉 https://science-wizard.github.io/Emotional-intelligence/**
+
+The full interactive experience is live on GitHub Pages (served from `main` → `/docs`):
+
+- **Landing page** — warm, classy editorial design: deep warm-plum hero with floating hearts and a breathing-heart visual, ivory body, Fraunces serif + Manrope, scroll-reveal animations (respecting `prefers-reduced-motion`).
+- **Learning Academy** — all five Goleman pillars as deep lessons (concept → psychology → real moment → practice → reflection → knowledge check), with progress rings persisted locally.
+- **🎭 Scenario Simulator** — the four signature situations (being misunderstood, handling criticism, unreciprocated effort, someone else's success) with step-by-step choices, per-choice feedback, live five-dimension scores, and a debrief.
+- **❤️ Emotion Journal** — expressive 10-emotion selector, intensity, situation / triggers / thoughts / response / alternative-response fields, plus an emotional pattern analyzer (most-felt emotions, common triggers). **Private by design: everything stays in `localStorage` on your device — no account, no server.**
+- **EQ Assessment** — 15 reflective questions → five-dimension profile with strongest pillar, growth edge, and a suggested learning path (presented as reflective indicators, not a diagnosis).
+- **Progress dashboard** — lessons, simulations, journal activity, assessment, and daily challenges gathered in one calm place, plus today's rotating challenge on the home page.
+
+### Run it locally
+
+No build step — it's a dependency-free static site in [`docs/`](docs/) (educational content lives separately in [`docs/data.js`](docs/data.js)):
+
+```bash
+python3 -m http.server 8000 --directory docs
+# then open http://localhost:8000
+```
+
+### Deploy (GitHub Pages)
+
+Pages is configured to serve **`/docs` from the `main` branch** — no `gh-pages` branch, no CI workflows. To update the site, just edit and commit to `main`.
+
 ⸻
 
 ❤️ 1. What is EQ?
